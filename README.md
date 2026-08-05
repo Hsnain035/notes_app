@@ -1,17 +1,34 @@
-# notes_app
+**Notes App**\
+A simple and modern Flutter Notes App that allows users to create, edit, delete, search, and manage notes. The application uses local storage to save notes, ensuring they remain available even after the app is closed.
 
-A new Flutter project.
+**Features**\
+Create new notes\
+Edit existing notes\
+Delete notes\
+Search notes\
+Local data storage using Hive\
+Responsive and clean user interface\
+Fast performance with Flutter\
+State management using Provider
 
-## Getting Started
+**Tech Stack**\
+Framework: Flutter\
+Language: Dart\
+State Management: Provider\
+Local Database: Hive CE\
+Code Generation: build_runner & hive_ce_generator
 
-This project is a starting point for a Flutter application.
+**Project Structure**\
+lib/\
+├── models/\
+├── providers/\
+├── screens/\
+├── services/\
+├── widgets/\
+└── main.dart
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**Prerequisites**\
+Flutter SDK\
+Dart SDK\
+Android Studio or VS Code\
+Chrome or Android Emulator (optional)
